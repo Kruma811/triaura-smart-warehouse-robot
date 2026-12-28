@@ -4,8 +4,8 @@
 
 ## Team
 
-- Anas Musleh
-- Baraa Albzour
+- Anas Musleh - 202411055
+- Baraa Albzour - 202411378
 - Mohammad Ghannam
 
 ## Project goal
