@@ -1,0 +1,10 @@
+{
+	"autodeskProduct": "Fusion360",
+	"type": "script",
+	"author": "TRIAURA",
+	"description": {
+		"": "Builds the complete parametric TRIAURA robot assembly"
+	},
+	"supportedOS": "windows|mac",
+	"editEnabled": true
+}

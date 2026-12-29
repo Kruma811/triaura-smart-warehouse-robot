@@ -1,0 +1,16 @@
+# Outline values come from the CAD model (triaura_spec.py). Update them if the chassis changes.
+triaura_control:
+  ros__parameters:
+    lidar_x: 0.045
+    front: 0.100
+    rear: 0.180
+    swing_radius: 0.210
+    side_margin: 0.020
+    max_linear: 0.20        # m/s
+    max_angular: 0.80       # rad/s
+    turn_speed: 0.60        # rad/s
+    stop_distance: 0.15     # m, gap in front of the robot
+    slow_distance: 0.50
+    resume_distance: 0.80
+    scan_timeout: 0.6       # s, about three scans at 5.5 Hz
+    request_timeout: 0.6    # s, manual mode stops this long after the last request

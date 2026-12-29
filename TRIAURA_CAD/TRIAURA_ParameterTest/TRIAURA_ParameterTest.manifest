@@ -1,0 +1,10 @@
+{
+	"autodeskProduct": "Fusion360",
+	"type": "script",
+	"author": "TRIAURA",
+	"description": {
+		"": "Checks that the open TRIAURA design follows its parameters"
+	},
+	"supportedOS": "windows|mac",
+	"editEnabled": true
+}

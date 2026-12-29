@@ -1,0 +1,331 @@
+{
+ "errors": [],
+ "warnings": [],
+ "volumes_mm3": {
+  "Chassis_Front": 149601.54828140783,
+  "Chassis_Rear": 114232.1271755148,
+  "Chassis_JointPlate": 31612.181375834545,
+  "MotorBracket_Left": 22738.74479133442,
+  "Gearmotor_Left": 69712.7954963623,
+  "WheelHub_Left": 2748.4223329931488,
+  "Wheel_Left": 40934.95227627676,
+  "MotorBracket_Right": 22738.744791334404,
+  "Gearmotor_Right": 69712.7954963623,
+  "WheelHub_Right": 2748.4223329931483,
+  "Wheel_Right": 40934.95227627676,
+  "CasterMount": 25018.93674185362,
+  "BallCaster": 6792.08849774273,
+  "BatteryTray": 68050.7009098607,
+  "BatteryEnvelope_MAX": 202500.0,
+  "RaspberryPi_Platform": 16040.71096173524,
+  "RaspberryPi4": 21574.630185156468,
+  "MotorDriver_Mount": 16264.851987006505,
+  "MotorDriver_MDD10A": 40004.80000000003,
+  "IMU_Mount": 3083.1037175158413,
+  "IMU_Board": 530.9805328941529,
+  "Camera_Bracket": 8080.506190571422,
+  "Camera_Module3": 1541.0824825531508,
+  "LidarFrame_Left": 28893.964353739346,
+  "LidarFrame_Right": 28893.964353739346,
+  "Lidar_Plate": 33181.94159988824,
+  "Lidar_Standoffs": 1963.4954084935375,
+  "RPLIDAR_A1M8": 157322.74516054732,
+  "Fasteners": 10047.46534906408
+ },
+ "joints": [
+  "left_wheel_joint",
+  "right_wheel_joint"
+ ],
+ "unconstrained": [
+  "Chassis_Front",
+  "Chassis_Rear",
+  "RaspberryPi_Platform",
+  "MotorDriver_Mount",
+  "IMU_Mount",
+  "Fasteners",
+  "Fasteners",
+  "Fasteners",
+  "Fasteners",
+  "Fasteners",
+  "Fasteners",
+  "Fasteners",
+  "Fasteners",
+  "Fasteners",
+  "Fasteners",
+  "Fasteners",
+  "Fasteners"
+ ],
+ "interference": [
+  [
+   "Fasteners",
+   "Fasteners",
+   16.9646003293856
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.9646003293856
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.9646003293856
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.9646003293856
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.9646003293856
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.9646003293856
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.9646003293856
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.9646003293856
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385718
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385718
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385718
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385718
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385718
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385718
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385764
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385764
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385764
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385764
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385764
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385764
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385267
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.96460032938573
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.96460032938573
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385267
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385764
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385764
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385686
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385686
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385686
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385686
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385764
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385764
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.96460032938563
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.96460032938563
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385718
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385718
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385686
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.9646003293856
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.9646003293856
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385686
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385686
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.9646003293856
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.9646003293856
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385686
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   9.817477042468553
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   9.817477042468488
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   9.817477042468488
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   9.817477042468553
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385764
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385718
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385718
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   16.964600329385764
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   9.817477042468532
+  ],
+  [
+   "Fasteners",
+   "Fasteners",
+   9.817477042468534
+  ]
+ ],
+ "seconds": 355.1
+}

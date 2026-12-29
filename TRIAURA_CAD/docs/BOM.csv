@@ -1,0 +1,38 @@
+﻿Type,Item,Qty,Material / reference part,Status
+Printed,Chassis_Front,1,PETG,Ready for a test print once the printer is confirmed
+Printed,Chassis_Rear,1,PETG,Ready for a test print once the printer is confirmed
+Printed,Chassis_JointPlate,1,PETG,Ready for a test print once the printer is confirmed
+Printed,MotorBracket_Left,2,PETG,HOLD: motor not chosen
+Printed,CasterMount,1,PETG,HOLD: caster not chosen; M2 pilot needs test print
+Printed,BatteryTray,1,PETG,HOLD: battery not chosen
+Printed,RaspberryPi_Platform,1,PLA or PETG,Ready for a test print once the printer is confirmed
+Printed,MotorDriver_Mount,1,PLA or PETG,HOLD: driver not bought; drawing marks holes approximate
+Printed,IMU_Mount,1,PLA or PETG,HOLD: IMU hole spacing unverified
+Printed,Camera_Bracket,1,PETG,HOLD: camera version to be confirmed
+Printed,LidarFrame_Left,2,PETG,Ready for a test print once the printer is confirmed
+Printed,Lidar_Plate,1,PETG,HOLD: LiDAR model to be identified
+Purchased,12 V 37 mm gearmotor with encoder,2,Reference: Pololu 37D with 64 CPR encoder,NOT CHOSEN
+Purchased,"Hub, 6 mm shaft, M3",2,Reference: Pololu 1999 (sold as a pair),Follows motor
+Purchased,Wheel 90 x 10 mm,2,Reference: Pololu 1435-1439 (sold as a pair),NOT CHOSEN
+Purchased,Ball caster 3/4 in metal,1,Reference: Pololu 955,NOT CHOSEN
+Purchased,2D LiDAR,1,In hand; plate fits RPLIDAR A1M8 or A2M8,IDENTIFY MODEL
+Purchased,Raspberry Pi 4 Model B,1,In hand,OK
+Purchased,Raspberry Pi Camera Module,1,In hand; bracket fits Module 2 and 3,CONFIRM VERSION
+Purchased,IMU,1,GY-521 (MPU6050) assumed,MEASURE HOLES
+Purchased,Motor driver,1,Cytron MDD10A,NOT BOUGHT
+Purchased,"Battery, 3S",1,Must fit 150 x 45 x 30 mm,NOT CHOSEN
+Purchased,"5 V converter for the Pi, fuse, power switch, E-stop",1,Not modelled; strap slots at the front of the deck,NOT CHOSEN
+Fastener,M3x16 button head,22,8 Motor brackets to chassis; 6 Chassis joint plate; 4 LiDAR frames to chassis (from below); 4 LiDAR plate to frames,
+Fastener,M3 nut,48,8 Motor brackets to chassis; 6 Chassis joint plate; 6 Battery tray to chassis; 4 Caster mount to chassis; 8 Pi and driver plates to chassis; 2 IMU mount to chassis; 2 Camera bracket to chassis; 4 LiDAR frames to chassis (from below); 4 LiDAR plate to frames; 4 Motor driver,
+Fastener,M3x12 button head,14,6 Battery tray to chassis; 4 Caster mount to chassis; 4 Motor driver,
+Fastener,M3x8 button head,14,"8 Pi and driver plates to chassis; 2 IMU mount to chassis; 4 RPLIDAR A2 only, instead of standoffs. Max 4 mm into LiDAR",
+Fastener,M3x10 button head,2,2 Camera bracket to chassis,
+Fastener,M2.5x12 pan head,4,4 Raspberry Pi 4,
+Fastener,M2.5 nut,6,4 Raspberry Pi 4; 2 IMU board (hole pattern unverified),
+Fastener,M2.5x10 pan head,2,2 IMU board (hole pattern unverified),
+Fastener,M3x8 button head + 0.5 mm washer,12,12 Motors to brackets. NEVER longer: 3.0 mm thread depth,
+Fastener,M3x8 pan head,12,12 Wheels to hubs,
+Fastener,M2x10 self-tapping / machine,2,2 Ball caster to mount,
+Fastener,M2x12 pan head + M2 nut,4,4 Camera to bracket,
+Fastener,M2.5 x 25 mm M-F standoff + M2.5x8 screw + M2.5 nut,4,4 RPLIDAR A1 only,
+Fastener,"Cable tie, 3.6 mm",6,"6 Battery stop, converter and cable strain relief",

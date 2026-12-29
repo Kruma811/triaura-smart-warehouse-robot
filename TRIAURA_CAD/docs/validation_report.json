@@ -1,0 +1,539 @@
+{
+ "params": {
+  "WheelDiameter": 90.0,
+  "WheelWidth": 10.0,
+  "GearboxDia": 36.8,
+  "GearboxLength": 24.0,
+  "MotorCanDia": 34.8,
+  "MotorCanLength": 30.7,
+  "EncoderDia": 34.0,
+  "EncoderLength": 15.4,
+  "ShaftDia": 6.0,
+  "ShaftLength": 22.0,
+  "ShaftOffset": 7.0,
+  "BossDia": 12.0,
+  "BossLength": 6.0,
+  "MotorBoltCircle": 31.0,
+  "HubFlangeDia": 25.4,
+  "HubFlangeThk": 5.0,
+  "HubBarrelDia": 12.0,
+  "HubBarrelLen": 4.2,
+  "MotorFaceY": 82.0,
+  "MotorTopGap": 1.6,
+  "BracketThk": 5.0,
+  "BracketEarHeight": 7.0,
+  "CasterHeight": 20.9,
+  "CasterDia": 22.9,
+  "CasterBallDia": 19.05,
+  "CasterHolePitch": 15.5,
+  "CasterPilotDia": 1.7,
+  "Wheelbase": 166.0,
+  "ChassisLength": 280.0,
+  "ChassisWidth": 180.0,
+  "ChassisThickness": 5.0,
+  "FrontOverhang": 100.0,
+  "SeamOffset": 60.0,
+  "RimHeight": 8.0,
+  "RimWall": 3.0,
+  "CornerRadius": 8.0,
+  "SpliceWidth": 36.0,
+  "SpliceThk": 5.0,
+  "PegDia": 8.0,
+  "PegClear": 0.4,
+  "M3Clear": 3.4,
+  "M3NutAF": 5.7,
+  "M3NutDepth": 2.6,
+  "M25Clear": 2.9,
+  "M25NutAF": 5.2,
+  "M25NutDepth": 2.2,
+  "M2Clear": 2.4,
+  "BatteryMaxW": 45.0,
+  "BatteryMaxH": 30.0,
+  "BatteryMaxL": 150.0,
+  "TrayX": 116.0,
+  "TrayLength": 170.0,
+  "TrayWall": 3.0,
+  "TrayFlange": 10.0,
+  "TrayFlangeThk": 4.0,
+  "LidarX": 45.0,
+  "FrameHeight": 50.0,
+  "FrameY": 34.0,
+  "FrameThk": 10.0,
+  "LidarPlateThk": 4.0,
+  "LidarStandoff": 25.0,
+  "LidarScanAboveFeet": 20.8,
+  "A2HoleOffset": 20.86,
+  "BoardPlateL": 108.0,
+  "BoardPlateThk": 3.0,
+  "BoardX": 94.5,
+  "PiY": 39.0,
+  "DriverY": 41.0,
+  "BoardBossH": 7.5,
+  "PiHoleX": 58.0,
+  "PiHoleY": 49.0,
+  "DriverHoleX": 78.74,
+  "DriverHoleY": 55.88,
+  "CameraX": 80.0,
+  "CameraAboveDeck": 32.0,
+  "CamHolePitchY": 21.0,
+  "CamHolePitchZ": 12.5,
+  "ImuHolePitch": 15.24,
+  "ImuHoleX": 5.5,
+  "ImuBossH": 5.5,
+  "AxleZ": 45.0,
+  "MotorZ": 38.0,
+  "ChassisZ": 58.0,
+  "DeckZ": 63.0,
+  "CameraZ": 95.0,
+  "GroundClearance": 19.6,
+  "TrackWidth": 218.0,
+  "LidarPlateZ": 113.0,
+  "LidarScanZ": 162.8,
+  "TrayInnerH": 32.0,
+  "TrayInnerW": 46.0,
+  "FrontLen": 160.0,
+  "RearLen": 120.0
+ },
+ "parts": {
+  "Chassis_Front": {
+   "kind": "printed",
+   "bodies": 1,
+   "volume": 149601.54828140768,
+   "solids": 1,
+   "valid": true,
+   "print_size": [
+    160.0,
+    180.0,
+    13.0
+   ]
+  },
+  "Chassis_Rear": {
+   "kind": "printed",
+   "bodies": 1,
+   "volume": 114232.12717551489,
+   "solids": 1,
+   "valid": true,
+   "print_size": [
+    120.0,
+    180.0,
+    13.0
+   ]
+  },
+  "Chassis_JointPlate": {
+   "kind": "printed",
+   "bodies": 1,
+   "volume": 31612.18137583455,
+   "solids": 1,
+   "valid": true,
+   "print_size": [
+    36.0,
+    174.0,
+    8.0
+   ]
+  },
+  "MotorBracket_Left": {
+   "kind": "printed",
+   "bodies": 1,
+   "volume": 22738.744791334433,
+   "solids": 1,
+   "valid": true,
+   "print_size": [
+    72.0,
+    38.4,
+    30.0
+   ]
+  },
+  "Gearmotor_Left": {
+   "kind": "hardware",
+   "bodies": 1,
+   "volume": 69712.7954963593,
+   "solids": 1,
+   "valid": true
+  },
+  "WheelHub_Left": {
+   "kind": "hardware",
+   "bodies": 1,
+   "volume": 2748.4223329930305,
+   "solids": 1,
+   "valid": true
+  },
+  "Wheel_Left": {
+   "kind": "hardware",
+   "bodies": 1,
+   "volume": 40934.95227627501,
+   "solids": 1,
+   "valid": true
+  },
+  "MotorBracket_Right": {
+   "kind": "printed",
+   "bodies": 1,
+   "volume": 22738.74479133442,
+   "solids": 1,
+   "valid": true,
+   "print_size": [
+    72.0,
+    38.4,
+    30.0
+   ]
+  },
+  "Gearmotor_Right": {
+   "kind": "hardware",
+   "bodies": 1,
+   "volume": 69712.7954963593,
+   "solids": 1,
+   "valid": true
+  },
+  "WheelHub_Right": {
+   "kind": "hardware",
+   "bodies": 1,
+   "volume": 2748.422332993031,
+   "solids": 1,
+   "valid": true
+  },
+  "Wheel_Right": {
+   "kind": "hardware",
+   "bodies": 1,
+   "volume": 40934.95227627501,
+   "solids": 1,
+   "valid": true
+  },
+  "CasterMount": {
+   "kind": "printed",
+   "bodies": 1,
+   "volume": 25018.93674185363,
+   "solids": 1,
+   "valid": true,
+   "print_size": [
+    24.0,
+    64.0,
+    37.1
+   ]
+  },
+  "BallCaster": {
+   "kind": "hardware",
+   "bodies": 1,
+   "volume": 6792.088497742555,
+   "solids": 1,
+   "valid": true
+  },
+  "BatteryTray": {
+   "kind": "printed",
+   "bodies": 1,
+   "volume": 68050.7009098609,
+   "solids": 1,
+   "valid": true,
+   "print_size": [
+    72.0,
+    35.0,
+    170.0
+   ]
+  },
+  "BatteryEnvelope_MAX": {
+   "kind": "envelope",
+   "bodies": 1,
+   "volume": 202500.0,
+   "solids": 1,
+   "valid": true
+  },
+  "RaspberryPi_Platform": {
+   "kind": "printed",
+   "bodies": 1,
+   "volume": 16040.710961735218,
+   "solids": 1,
+   "valid": true,
+   "print_size": [
+    108.0,
+    62.0,
+    10.5
+   ]
+  },
+  "RaspberryPi4": {
+   "kind": "hardware",
+   "bodies": 1,
+   "volume": 21574.63018515644,
+   "solids": 1,
+   "valid": true
+  },
+  "MotorDriver_Mount": {
+   "kind": "printed",
+   "bodies": 1,
+   "volume": 16264.85198700647,
+   "solids": 1,
+   "valid": true,
+   "print_size": [
+    108.0,
+    70.0,
+    10.5
+   ]
+  },
+  "MotorDriver_MDD10A": {
+   "kind": "hardware",
+   "bodies": 1,
+   "volume": 40004.79999999997,
+   "solids": 1,
+   "valid": true
+  },
+  "IMU_Mount": {
+   "kind": "printed",
+   "bodies": 1,
+   "volume": 3083.1037175158344,
+   "solids": 1,
+   "valid": true,
+   "print_size": [
+    22.0,
+    46.0,
+    8.5
+   ]
+  },
+  "IMU_Board": {
+   "kind": "hardware",
+   "bodies": 1,
+   "volume": 530.9805328941515,
+   "solids": 1,
+   "valid": true
+  },
+  "Camera_Bracket": {
+   "kind": "printed",
+   "bodies": 1,
+   "volume": 8080.506190571425,
+   "solids": 1,
+   "valid": true,
+   "print_size": [
+    30.0,
+    48.0,
+    30.0
+   ]
+  },
+  "Camera_Module3": {
+   "kind": "hardware",
+   "bodies": 1,
+   "volume": 1541.082482553139,
+   "solids": 1,
+   "valid": true
+  },
+  "LidarFrame_Left": {
+   "kind": "printed",
+   "bodies": 1,
+   "volume": 28893.964353739317,
+   "solids": 1,
+   "valid": true,
+   "print_size": [
+    113.0,
+    50.0,
+    10.0
+   ]
+  },
+  "LidarFrame_Right": {
+   "kind": "printed",
+   "bodies": 1,
+   "volume": 28893.964353739313,
+   "solids": 1,
+   "valid": true,
+   "print_size": [
+    113.0,
+    50.0,
+    10.0
+   ]
+  },
+  "Lidar_Plate": {
+   "kind": "printed",
+   "bodies": 1,
+   "volume": 33181.941599888196,
+   "solids": 1,
+   "valid": true,
+   "print_size": [
+    113.0,
+    80.0,
+    4.0
+   ]
+  },
+  "Lidar_Standoffs": {
+   "kind": "hardware",
+   "bodies": 4,
+   "volume": 1963.4954084936205,
+   "solids": 4,
+   "valid": true
+  },
+  "RPLIDAR_A1M8": {
+   "kind": "hardware",
+   "bodies": 1,
+   "volume": 157322.74516053885,
+   "solids": 1,
+   "valid": true
+  },
+  "Fasteners": {
+   "kind": "hardware",
+   "bodies": 162,
+   "volume": 10047.465349064178,
+   "solids": 162,
+   "valid": true
+  }
+ },
+ "checks": [
+  [
+   "Every part is a valid solid; printed parts are one piece",
+   true,
+   "all"
+  ],
+  [
+   "No interference between any two parts",
+   true,
+   "29 parts, all pairs"
+  ],
+  [
+   "Every printed part fits a 220 mm cube with 5 mm margin",
+   true,
+   "all"
+  ],
+  [
+   "Wheel and hub clear printed parts by >= 2 mm",
+   true,
+   "wheel 14.0 mm, hub 7.8 mm"
+  ],
+  [
+   "Ground clearance >= 15 mm",
+   true,
+   "19.6 mm at MotorBracket_Left"
+  ],
+  [
+   "Wheels and caster touch the same floor plane",
+   true,
+   {
+    "Wheel_Left": 0.0,
+    "Wheel_Right": 0.0,
+    "BallCaster": 0.0
+   }
+  ],
+  [
+   "LiDAR 360 deg scan plane is unobstructed (A1 and A2)",
+   true,
+   "scan plane A1 162.8, A2 148.0 mm; highest other part 118.7 mm"
+  ],
+  [
+   "Camera view clear: Module 3",
+   true,
+   "66 x 41 deg"
+  ],
+  [
+   "Camera view clear: Module 2",
+   true,
+   "62.2 x 48.8 deg"
+  ],
+  [
+   "Camera view clear: Module 3 Wide",
+   true,
+   "102 x 67 deg"
+  ],
+  [
+   "Access: USB and Ethernet (rear, 40 mm)",
+   true,
+   "clear"
+  ],
+  [
+   "Access: USB-C and HDMI (left, 40 mm)",
+   true,
+   "clear"
+  ],
+  [
+   "Access: GPIO (above, 25 mm)",
+   true,
+   "clear"
+  ],
+  [
+   "Access: microSD (front, 18 mm)",
+   true,
+   "clear"
+  ],
+  [
+   "Access: Battery slides out (left)",
+   true,
+   "clear"
+  ],
+  [
+   "Stable with 150-450 g battery (estimated masses)",
+   true,
+   [
+    {
+     "battery_g": 150,
+     "total_g": 1481,
+     "printed_g": 469,
+     "cog": [
+      -33.4,
+      -0.7,
+      63.6
+     ],
+     "caster_load_pct": 20.1,
+     "brake_tip_g": 0.52,
+     "side_tip_deg": 48.6
+    },
+    {
+     "battery_g": 300,
+     "total_g": 1631,
+     "printed_g": 469,
+     "cog": [
+      -41.0,
+      -0.9,
+      61.5
+     ],
+     "caster_load_pct": 24.7,
+     "brake_tip_g": 0.67,
+     "side_tip_deg": 47.8
+    },
+    {
+     "battery_g": 450,
+     "total_g": 1781,
+     "printed_g": 469,
+     "cog": [
+      -47.3,
+      -1.1,
+      59.8
+     ],
+     "caster_load_pct": 28.5,
+     "brake_tip_g": 0.79,
+     "side_tip_deg": 47.1
+    }
+   ]
+  ]
+ ],
+ "stability": [
+  {
+   "battery_g": 150,
+   "total_g": 1481,
+   "printed_g": 469,
+   "cog": [
+    -33.4,
+    -0.7,
+    63.6
+   ],
+   "caster_load_pct": 20.1,
+   "brake_tip_g": 0.52,
+   "side_tip_deg": 48.6
+  },
+  {
+   "battery_g": 300,
+   "total_g": 1631,
+   "printed_g": 469,
+   "cog": [
+    -41.0,
+    -0.9,
+    61.5
+   ],
+   "caster_load_pct": 24.7,
+   "brake_tip_g": 0.67,
+   "side_tip_deg": 47.8
+  },
+  {
+   "battery_g": 450,
+   "total_g": 1781,
+   "printed_g": 469,
+   "cog": [
+    -47.3,
+    -1.1,
+    59.8
+   ],
+   "caster_load_pct": 28.5,
+   "brake_tip_g": 0.79,
+   "side_tip_deg": 47.1
+  }
+ ]
+}

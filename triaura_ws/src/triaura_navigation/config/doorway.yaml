@@ -1,0 +1,14 @@
+triaura_doorway:
+  ros__parameters:
+    min_width: 0.60          # m, openings outside this range are not doorways
+    max_width: 1.10
+    line_tolerance: 0.03     # m, about three times the LiDAR noise
+    min_wall: 0.20           # m of wall that must be visible on each side
+    open_depth: 0.40         # m that beams must reach beyond the opening
+    standoff: 0.65           # m in front of the door where the robot lines up
+    exit_distance: 0.50      # m past the door where crossing is complete
+    speed: 0.20              # m/s
+    turn_speed: 0.60         # rad/s
+    confirmations: 3         # matching scans before a door is trusted
+    approach_timeout: 90.0   # s
+    cross_timeout: 45.0      # s
