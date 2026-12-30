@@ -4,9 +4,9 @@
 
 ## Team members
 
-- Anas Musleh:202411055
-- Baraa Albzour:202411378
-- Mohammad Ghannam:202411464
+- Anas Musleh - 202411055
+- Baraa Albzour - 202411378
+- Mohammad Ghannam - 202411464
 
 ## Project goal
 
